@@ -1,13 +1,7 @@
 "use client";
 
-import { TypingText } from "@/components/terminal/TypingText";
+import { BootSequence } from "@/features/boot";
 
 export default function Home() {
-  return (
-    <main className="flex min-h-screen items-center justify-center bg-black">
-      <TypingText
-        text="Initializing GENESIS OS..."
-      />
-    </main>
-  );
+  return <BootSequence />;
 }
